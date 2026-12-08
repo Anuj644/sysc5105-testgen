@@ -39,13 +39,13 @@ src/test/java/dates/            SmokeTest, DatesCombinatorialTest, DatesCategory
                                 DatesMetamorphicTest, DatesImprovementTest
 testdata/                       PICT models (quadratic.pict, dates.pict), generated suites
                                 (*_pairwise.tsv, *_3way.tsv), category-partition frames (*_cp_frames.csv)
-testdata/README.txt             what each test data file is
+testdata/README.md             what each test data file is
 testdata/category_partition_design.md   categories, choices, constraints and frames
 scripts/measure.ps1             scoped JaCoCo and PIT readers for the dates
 scripts/timing.ps1              timing of every suite in one session
 results/log.md                  full experiment log (every run, every number)
 results/findings_*.txt          defects recorded by the tests (one clean copy per run)
-results/README.txt              what each results file is
+results/README.md              what each results file is
 results/SYSC_5105_Project_Evidence.pdf   screenshots of the runs, with the method for each step
 ```
 
