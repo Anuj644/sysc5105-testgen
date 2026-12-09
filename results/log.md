@@ -600,6 +600,8 @@ Machine: Windows 11, 24 logical processors, Java 17.0.20, Maven 3.10.0.
 | Dates     | Category-partition | 29    | 0.260    | 0.311, 0.281, 0.295, 0.301, 0.112       | 9.0 ms   |
 | Dates     | Metamorphic        | 856   | 1.694    | 0.873, 1.991, 1.961, 1.804, 1.839       | 2.0 ms   |
 | Dates     | Improvement        | 7     | 0.257    | 0.259, 0.261, 0.265, 0.268, 0.233       | 36.7 ms  |
+
+
 Three-technique totals: quadratic 2.327 s, dates 3.136 s.
 Observations:
 - Category-partition is the cheapest suite on both programs (0.24 s and 0.26 s);
@@ -651,6 +653,8 @@ Replaces the category-partition row in the comparison tables.
 | Metamorphic                | 864   | 64%    | 62% (37/60)  | 6         | 17      | 86%      | 1.391          |
 | Three techniques (as first written) | 1123 | 70% | 67% (40/60) | 3     | 17      | 93%      | 2.327 (sum)    |
 | Final (+ improvement tests)| 1136  | 100%   | 97% (58/60)  | 2         | 0       | 97%      | 2.470 (sum)    |
+
+
 Category-partition before tuning (17 frames): 63% (38/60), 5 survivors, strength 88%.
 Times from Run 12 (one session, JaCoCo off, mean of 5). Sums of class times.
 
