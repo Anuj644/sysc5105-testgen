@@ -683,6 +683,7 @@ Times from Run 12 (one session, JaCoCo off, mean of 5). Sums of class times.
 | DT7 locale changes the output of valid dates        | no            | no             | yes (4)     | no          |
 | DT8 parseAnyDate: last matching format wins         | no            | no             | no          | yes         |
 | DT9 parseAnyDate prints 40 stack traces per call    | no            | no             | no          | yes         |
+
 Counts are distinct failing inputs where the findings file lists them.
 D2 note: the combinatorial test does not execute these inputs (it would hang);
 the hang was confirmed by running the program by hand.
