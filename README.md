@@ -5,7 +5,8 @@ category-partition, metamorphic) on two Java programs, measured with JaCoCo
 (branch/line coverage), PIT (mutation score) and wall-clock execution time.
 
 Repository: https://github.com/Anuj644/sysc5105-testgen
-Author: Anuj Dinkar Abhyankar, Student Number - 101405087
+Video: https://drive.google.com/file/d/1TRl89AdY39wLd4g9MmV8mITLl9JJ9QZR/view?usp=sharing
+Anuj Dinkar Abhyankar, Student Number - 101405087
 
 Platform: the mvn commands (mvn clean test, PIT, JaCoCo) work on any system with
 Java 17 and Maven 3.10. The two measurement scripts, scripts/measure.ps1 and
