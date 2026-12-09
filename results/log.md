@@ -703,16 +703,6 @@ the hang was confirmed by running the program by hand.
    after reading survivors while the others were not.
 
 
-
-## Decisions
-- [x] DateHelper approved as case study (provided on the course page).
-- [x] Instructor confirmed: removing Android-only methods is OK; coverage and mutation
-      score may be measured on the conversion-related methods only.
-Scope for dates: convert, parseDate, getDesiredFormat (2 overloads), getDateOnly
-(2 overloads), parseAnyDate, DateFormats.getDateFormat.
-- [ ] Not yet answered: does the 6-page limit include the AI disclosure and
-      references?
-
 ## AI assistance used so far (for the disclosure section)
 AI Use Statement. I used AI for the following purposes only: explaining concepts and error messages (Maven, JaCoCo, PIT and PICT); build and tool setup (the pom.xml configuration and PICT command syntax); code needed only to compile the programs (the empty NotEnoughPrecisionException class and the convert() wrapper in DateHelper.java); measurement scripts that contain no test inputs or expected outputs (scripts/measure.ps1 and scripts/timing.ps1); and grammar correction of text I wrote. Files with AI-assisted content carry an “AI-assisted” comment label.
 
