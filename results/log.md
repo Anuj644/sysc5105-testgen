@@ -704,13 +704,6 @@ the hang was confirmed by running the program by hand.
 
 
 
-
-## Remaining work
-- Single-session timing run of all eight suites (scripts/timing.ps1). (done)
-- Cross-program comparison table and gaps discussion. (done)
-- README, IEEE report (6 pages) with the AI disclosure, video (10 min max).
-
-
 ## Decisions
 - [x] DateHelper approved as case study (provided on the course page).
 - [x] Instructor confirmed: removing Android-only methods is OK; coverage and mutation
